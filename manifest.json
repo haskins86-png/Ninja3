@@ -1,0 +1,2 @@
+{"name":"Ninja del Bosc","short_name":"Ninja Bosc","lang":"ca","start_url":"./","scope":"./","display":"fullscreen","orientation":"landscape","background_color":"#14352a","theme_color":"#14352a",
+"icons":[{"src":"icon.png","sizes":"512x512","type":"image/png","purpose":"any"},{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]}
